@@ -1,5 +1,5 @@
 NB! Needs formatting!
-Original is here: https://docs.google.com/document/d/1anX_hHLsaH56ng3CPxjFDH7drr11QhZGuyZvhtvcV-s/edit#
+Original is here: 
 
 AHM2018 Programme Committee live minutes 10.08.2017
 
