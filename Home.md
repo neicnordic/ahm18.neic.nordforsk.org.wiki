@@ -7,17 +7,16 @@ Absence: none
 
 ## Choice of framework for conference page hosting.
 
-* I have set up a preliminary skeleton here: https://neicnordic.github.io/ahm18.neic.nordforsk.org/ which is a copy of Radovans stuff. 
-**Decision point: we stick with this
+*  A preliminary skeleton here: https://neicnordic.github.io/ahm18.neic.nordforsk.org/ which is a copy of Radovans stuff. 
+
+** Decision point: we stick with this
+
 * Use of planning tools/wiki
+
 **Use wiki on the github page https://github.com/neicnordic/ahm18.neic.nordforsk.org which is linked from the menu Sources to the very right upper corner of https://neicnordic.github.io/ahm18.neic.nordforsk.org/
     Good to have everything in one single place
 
-##Status keynote speaker(s)
-
-Action-points in orange
-
-Questions in red
+## Status keynote speaker(s)
 
 Greg Wilson - can unfortunately not come
 
@@ -29,14 +28,14 @@ Action points:
 
 fill in some short info about the suggested speakers and topics so that we can use that to prioritize who to invite for plan C.
 
-    Contact Romain - can he attend?
-    ESS: who suggested? Fill in info on contact person
-    Tommi Nyrönen https://www.youtube.com/watch?v=w16EQ9oZ_Ws
-    Steven Newhouse https://www.ebi.ac.uk/about/people/steven-newhouse
-    rafael.jimenez@elixir-europe.org Software development best practices group in ELIXIR https://f1000research.com/articles/6-876/v1
-    Jurgen Appelo Leadership guru Jurgen Appelo calls himself a creative networker.
-    SSI (Software Sustainability Institute UK) :...
-    SciLifeLab: ...
+Contact Romain - can he attend?
+ESS: who suggested? Fill in info on contact person
+Tommi Nyrönen https://www.youtube.com/watch?v=w16EQ9oZ_Ws
+Steven Newhouse https://www.ebi.ac.uk/about/people/steven-newhouse
+rafael.jimenez@elixir-europe.org Software development best practices group in ELIXIR https://f1000research.com/articles/6-876/v1
+Jurgen Appelo Leadership guru Jurgen Appelo calls himself a creative networker.
+SSI (Software Sustainability Institute UK) :...
+SciLifeLab: ...
 
 Setting preliminary conference content
 
